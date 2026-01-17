@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Command App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎤 Voice Command App</h1>
+        <div class="status-panel">
+            <div class="status" id="status">Nhấn để bắt đầu nghe</div>
+            <div class="listening-indicator" id="indicator"></div>
+        </div>
+        
+        <div class="controls">
+            <button id="startBtn" class="btn primary">🎤 Bắt đầu nghe</button>
+            <button id="stopBtn" class="btn secondary" disabled>⏹️ Dừng</button>
+        </div>
+
+        <div class="output-panel">
+            <h3>Kết quả nhận diện:</h3>
+            <div id="transcript" class="transcript"></div>
+        </div>
+
+        <div class="commands-panel">
+            <h3>Các lệnh có sẵn:</h3>
+            <ul class="commands-list">
+                <li><strong>"xin chào"</strong> - Chào hỏi</li>
+                <li><strong>"mở Google"</strong> - Mở Google</li>
+                <li><strong>"mở YouTube"</strong> - Mở YouTube</li>
+                <li><strong>"thời gian"</strong> - Hiển thị thời gian</li>
+                <li><strong>"ngày hôm nay"</strong> - Hiển thị ngày</li>
+                <li><strong>"tính [số] cộng [số]"</strong> - Tính toán đơn giản</li>
+                <li><strong>"đổi màu"</strong> - Đổi màu nền</li>
+                <li><strong>"xóa màn hình"</strong> - Xóa kết quả</li>
+            </ul>
+        </div>
+
+        <div class="response-panel">
+            <h3>Phản hồi:</h3>
+            <div id="response" class="response"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
